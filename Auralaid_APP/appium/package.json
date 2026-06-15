@@ -1,0 +1,12 @@
+{
+  "name": "auralaid-mobile-appium",
+  "private": true,
+  "version": "1.0.0",
+  "description": "Minimal Appium smoke test for Android",
+  "scripts": {
+    "test:smoke": "node smoke.android.js"
+  },
+  "dependencies": {
+    "webdriverio": "^9.19.2"
+  }
+}

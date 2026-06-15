@@ -1,0 +1,62 @@
+name: auralaid_mobile
+description: "Auralaid Bionic Interface"
+publish_to: 'none'
+version: 1.0.0+1
+environment:
+  sdk: '>=3.3.0 <4.0.0'
+
+dependencies:
+  flutter:
+    sdk: flutter
+  
+  # UI & ANIMATION
+  cupertino_icons: ^1.0.6
+  lucide_icons: ^0.257.0
+  google_fonts: ^6.1.0
+  flutter_animate: ^4.5.0
+  glass_kit: ^3.0.0
+  
+  # CHARTS (CRITICAL FOR BIO-VITALS)
+  fl_chart: ^0.66.0
+  
+  # MAPS (GOOGLE)
+  google_maps_flutter: ^2.5.0
+  geolocator: ^10.1.0
+  
+  # STATE MANAGEMENT
+  provider: ^6.0.0
+
+  # SENSORS & HARDWARE
+  sensors_plus: ^6.1.0
+  vibration: ^3.1.0
+  
+  # AUDIO & AI
+  noise_meter: ^5.1.0
+  speech_to_text: ^7.0.0
+  tflite_flutter: ^0.12.1
+  record: ^6.2.0
+  whisper_ggml_plus: ^1.5.0
+  path_provider: ^2.1.2
+  
+  # PERMISSIONS
+  permission_handler: ^12.0.1 
+  flutter_blue_plus: ^1.36.8
+
+  # UTILS
+  http: ^1.2.0
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^3.0.0
+
+dependency_overrides:
+  permission_handler: ^12.0.1
+  http: ^1.2.0
+
+flutter:
+  uses-material-design: true
+  assets:
+    - assets/models/yamnet.tflite
+    - assets/models/yamnet_class_map.csv
+    - assets/models/ggml-tiny.bin
